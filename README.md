@@ -1,2 +1,2 @@
 # pi-qr-jellyfin
-This project uses a QR code scanner on a Pi Zero 2 to read a video URL, sends it to the Pi400 to download using yt-dlp to a Jellyfin library, and begin playing on a smart TV with the Jellyfin app loaded. This code is my implementation of an original idea by Guy Dupont. See Readme for his URL.
+This project uses a QR code scanner on a Pi Zero 2 to read a video URL, send it to the Pi400 to download to a Jellyfin library using yt-dlp, and begin playing on a smart TV that has the Jellyfin app. This code is my implementation of an original idea by Guy Dupont to allow young children to control videos without browsing YouTube or using remotes. See Readme for his project URL.
