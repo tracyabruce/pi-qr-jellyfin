@@ -1,0 +1,20 @@
+{
+  "shared_secret": "replace-with-a-random-shared-secret",
+  "scanner": {
+    "input_backend": "usb_hid_scanner",
+    "receiver_url": "http://pi400.local:8787/enqueue",
+    "device_name_contains": "Netum",
+    "device_path": "",
+    "camera_backend": "rpicam",
+    "camera_index": 0,
+    "scan_cooldown_seconds": 8,
+    "preview_upload_seconds": 2,
+    "capture_width": 1280,
+    "capture_height": 720,
+    "rpicam_timeout_ms": 1000,
+    "autofocus_mode": "continuous",
+    "autofocus_range": "macro",
+    "lens_position": null,
+    "barcode_terminator_key": "KEY_ENTER"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "shared_secret": "replace-with-a-random-shared-secret",
+  "receiver": {
+    "host": "0.0.0.0",
+    "port": 8787,
+    "max_content_length_bytes": 2097152,
+    "success_sound_player": "aplay",
+    "success_sound_path": "/home/pi/pi-qr-jellyfin/sounds/din-ding.wav"
+  },
+  "downloads": {
+    "ytdlp_path": "yt-dlp",
+    "ytdlp_format": "bv*[vcodec^=avc1]+ba[acodec^=mp4a]/b[ext=mp4]/b",
+    "force_tv_safe_mp4": true,
+    "library_path": "/srv/jellyfin/media/QR-Imports",
+    "archive_path": "/var/lib/pi-qr-jellyfin/yt-dlp-archive.txt",
+    "media_index_path": "/var/lib/pi-qr-jellyfin/video-id-index.json",
+    "use_download_archive": false,
+    "cookie_file": "",
+    "extra_ytdlp_args": [],
+    "jellyfin_index_timeout_seconds": 300,
+    "jellyfin_refresh_settle_seconds": 10,
+    "pre_play_delay_seconds": 0,
+    "post_start_watchdog_seconds": 5
+  },
+  "jellyfin": {
+    "server_url": "http://127.0.0.1:8096",
+    "api_key": "replace-with-jellyfin-api-key",
+    "user_id": "replace-with-jellyfin-user-id",
+    "target_session_id": "",
+    "target_device_id": "",
+    "target_client_name_contains": "TV"
+  }
+}

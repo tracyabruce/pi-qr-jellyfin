@@ -1,0 +1,16 @@
+[Unit]
+Description=Pi 400 QR to Jellyfin receiver
+After=network-online.target jellyfin.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/pi-qr-jellyfin
+Environment=QR_JF_CONFIG=/home/pi/pi-qr-jellyfin/config.json
+ExecStart=/home/pi/pi-qr-jellyfin/.venv/bin/python /home/pi/pi-qr-jellyfin/pi400_receiver.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

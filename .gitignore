@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.venv/
+config.json
+*.local.json
+
+state/
+sounds/
+*.log
+
+.video-id-index.json
+yt-dlp-archive.txt

@@ -1,0 +1,16 @@
+[Unit]
+Description=Pi Zero 2 QR scanner sender
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/pi-qr-jellyfin
+Environment=QR_JF_CONFIG=/home/pi/pi-qr-jellyfin/config.json
+ExecStart=/home/pi/pi-qr-jellyfin/.venv/bin/python /home/pi/pi-qr-jellyfin/pi_zero_scanner.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
